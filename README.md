@@ -41,3 +41,7 @@ Then point your reverse proxy at `127.0.0.1:8085`, with HTTPS and access logging
 - **Back up** the `counter-data` volume (`counter.db` and `salt`). Keep `salt`: without it every device would count as new.
 - **Settings (environment):** `COUNTER_DATA` (default `/data`) and `COUNTER_PORT` (default `8080`).
   Log times are UTC unless you set `TZ`, for example `TZ: Europe/London`.
+
+## Licence
+
+[MIT](LICENSE)
